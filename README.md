@@ -9,6 +9,8 @@ npm install
 npm run server
 ```
 
+asdf
+
 Åbn en anden terminal i samme mappe:
 
 ```bash
